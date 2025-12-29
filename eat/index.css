@@ -1,0 +1,96 @@
+/* index.css */
+body {
+    font-family: '微軟正黑體', 'Arial', sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    background-color: #f7f7f7; /* 淺灰色背景 */
+    color: #333;
+}
+
+header {
+    background-color: #00897B; /* 台灣代表色之一的亮黃色 */
+    color: white;
+    padding: 20px 0;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+header h1 {
+    margin-bottom: 5px;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    padding: 10px 15px;
+    display: block;
+    transition: background-color 0.3s;
+}
+
+nav ul li a:hover {
+    background-color:#66CDAA; /* 懸停時顏色變深 */
+}
+
+main {
+    padding: 40px;
+    max-width: 1000px;
+    margin: 20px auto;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.05);
+}
+
+h2 {
+    color: #E64A19; /* 溫暖的紅色 */
+    border-bottom: 2px solid #FFC107;
+    padding-bottom: 10px;
+}
+
+.featured-dishes ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+
+.featured-dishes li {
+    background-color:#40E0D0;
+    border: 1px solid #FFECB3;
+    padding: 20px;
+    margin: 10px;
+    width: 40%;
+    text-align: center;
+    border-radius: 5px;
+    transition: transform 0.3s;
+}
+
+.featured-dishes li:hover {
+    transform: translateY(-5px);
+}
+
+.featured-dishes li a {
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+}
+
+footer {
+    text-align: center;
+    padding: 10px;
+    background-color: #333;
+    color: white;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}
